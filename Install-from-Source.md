@@ -27,7 +27,7 @@ If you want to do a non-standard build, see the file fossology/HACKING
 
 <pre># make install</pre>
 
-##### 4. [[Configure and tune the system|Configuration and Tuning]]
+##### 4. [[Configure and tune the system|Configuration and Tunig]]
 
 ##### 5. Run the postinstall script
 
